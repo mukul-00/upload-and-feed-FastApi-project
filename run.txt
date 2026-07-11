@@ -1,0 +1,11 @@
+to run this app
+
+first open Two terminal 
+terminal 1 and terminal 2
+
+⭐️ in terminal 1 run :- uv run main.py
+
+⭐️ in terminal 2 run :- uv run streamlit run UI.py
+
+
+# to activate venv :- source venv/bin/activate
